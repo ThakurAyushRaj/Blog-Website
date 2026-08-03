@@ -1,5 +1,4 @@
 import React from 'react';
-import { ArrowRight } from 'lucide-react';
 import { ImageTrail } from './ImageTrail';
 import { CreepyButton } from './CreepyButton';
 

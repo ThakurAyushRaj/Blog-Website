@@ -1,10 +1,9 @@
 import React, { useEffect } from 'react';
-import { Link, useParams, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { ArrowLeft, Clock, User, Calendar, Share2 } from 'lucide-react';
 import { CreepyButton } from '../components/CreepyButton';
 
 const ArticlePage: React.FC = () => {
-  const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
 
   // Scroll to top on mount

@@ -13,7 +13,7 @@
  * 8. 3D Perspective Trail
  */
 
-import React, { useRef, useEffect } from 'react';
+import { useRef, useEffect } from 'react';
 import { gsap } from 'gsap';
 
 function lerp(a: number, b: number, n: number): number {

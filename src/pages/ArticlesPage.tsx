@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { ArrowLeft, Clock, User, ArrowUpRight } from 'lucide-react';
+import { ArrowLeft, Clock, ArrowUpRight } from 'lucide-react';
 import { CreepyButton } from '../components/CreepyButton';
 import { articles } from '../data/blog-data';
 
